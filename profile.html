@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Profil - ConnectLocal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadProfile()">
+
+<header>
+    <h2>Mon Profil</h2>
+    <button onclick="goFeed()">Retour</button>
+</header>
+
+<div class="profile-box">
+    <img id="profilePhoto" class="profile-photo">
+    <h3 id="profileName"></h3>
+    <p>Total de publications : <span id="postCount"></span></p>
+</div>
+
+<div class="friends-section">
+    <h3>Amis :</h3>
+    <ul id="friendList"></ul>
+
+    <h3>Demandes d'amis :</h3>
+    <ul id="friendRequestsList"></ul>
+
+    <h3>Envoyer une demande :</h3>
+    <input type="text" id="addFriendUsername" placeholder="Nom d'utilisateur">
+    <button onclick="sendFriendRequest()">Envoyer</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

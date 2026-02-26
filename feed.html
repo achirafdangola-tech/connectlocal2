@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - ConnectLocal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initFeed()">
+
+<header>
+    <div class="logo">ConnectLocal</div>
+    <div>
+        <button onclick="toggleDarkMode()">🌙</button>
+        <button onclick="goProfile()">Profil</button>
+        <button onclick="logout()">Déconnexion</button>
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="create-post">
+        <textarea id="postContent" placeholder="Quoi de neuf ?"></textarea>
+        <br><br>
+        <button onclick="addPost()">Publier</button>
+    </div>
+
+    <div id="feed"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
